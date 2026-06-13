@@ -18,7 +18,7 @@
  */
 /*
 Recreation of GEGL Graph from a early 2022 study. May not be 100% accurate.
-Run this in Gimp's GEGL Graph filter to test without installing.
+Run this in Gimpꞌs GEGL Graph filter to test without installing.
 
 gegl:color-overlay value=#ffec00
 median-blur percentile=50 alpha-percentile=2
@@ -198,9 +198,9 @@ static void attach (GeglOperation *operation)
                                          "radius",       0,
                                          NULL);
 
- /*Repair GEGL Graph is a critical operation for Gimp's non-destructive future.
+ /*Repair GEGL Graph is a critical operation for Gimpꞌs non-destructive future.
 A median blur at zero radius is confirmed to make no changes to an image.
-This option resets gegl:opacity's value to prevent a known bug where
+This option resets gegl:opacityꞌs value to prevent a known bug where
 plugins like clay, glossy balloon and custom bevel glitch out when
 drop shadow is applied in a gegl graph below them.*/
 
